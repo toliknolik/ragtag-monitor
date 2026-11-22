@@ -1,40 +1,8 @@
 {
-  "total_scanned": 8052,
-  "matching_filters": 845,
-  "notable_matches": 390,
+  "total_scanned": 8046,
+  "matching_filters": 803,
+  "notable_matches": 369,
   "top": [
-    {
-      "id": "9814385656067",
-      "brand": "BLACK COMME des GARCONS",
-      "title": "BLACK COMME des GARCONS Other",
-      "handle": "2125426o0038",
-      "url": "https://ragtag-global.com/products/2125426o0038",
-      "color": "Black",
-      "size": "M",
-      "width_cm": 75.0,
-      "length_cm": 64.0,
-      "sleeve_cm": 64.0,
-      "ratio": 1.172,
-      "material": "100% polyester",
-      "other_details": "Season: Spring-Summer Pockets: Yes Outside Pockets: 4 Translucency: None Fabric thickness: normal Lining: None Elasticity: None Gloss: None Opening and closing: button Pattern: Plain Store information Product condition N Like new or almost new, may have some i",
-      "padding": "not specified",
-      "season": "spring/summer",
-      "price_raw": "52740",
-      "currency": "unverified",
-      "tags": [
-        "category_md",
-        "color_Black",
-        "condition_A",
-        "countryoforigin_Japan",
-        "gender_Mens",
-        "product-type_Blouson jackets",
-        "season_spring/summer",
-        "size_M"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0643/3128/4739/files/2125426o0038_1.jpg?v=1794961403",
-      "notable": true,
-      "score": 86
-    },
     {
       "id": "9388447072515",
       "brand": "C.E",
@@ -1278,6 +1246,38 @@
         "size_M"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0643/3128/4739/files/3357226o3289_1.jpg?v=1793055637",
+      "notable": true,
+      "score": 78
+    },
+    {
+      "id": "9757177413891",
+      "brand": "AMBUSH",
+      "title": "AMBUSH Denim jackets",
+      "handle": "3357226o3290",
+      "url": "https://ragtag-global.com/products/3357226o3290",
+      "color": "Gray (denim)",
+      "size": "M",
+      "width_cm": 65.0,
+      "length_cm": 61.0,
+      "sleeve_cm": 61.0,
+      "ratio": 1.066,
+      "material": "100% cotton",
+      "other_details": "Season: All season Pockets: Yes Outside Pockets: 4 Translucency: None Fabric thickness: normal Lining: None Elasticity: None Gloss: None Opening and closing: button Opening and closing: zipper Store information Product condition N Like new or almost new, may h",
+      "padding": "not specified",
+      "season": "unknown",
+      "price_raw": "30389",
+      "currency": "unverified",
+      "tags": [
+        "category_cj",
+        "color_Gray",
+        "condition_NEW",
+        "countryoforigin_Japan",
+        "gender_Mens",
+        "product-type_Blouson jackets",
+        "season_all-season",
+        "size_M"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0643/3128/4739/files/3357226o3290_1.jpg?v=1793055644",
       "notable": true,
       "score": 78
     }
