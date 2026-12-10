@@ -9,25 +9,25 @@
     "men_blousonjackets_workjackets"
   ],
   "collection_counts": {
-    "men_blousonjackets_millitaryjackets": 452,
-    "men_blousonjackets_blousonjackets": 1063,
-    "men_blousonjackets_other": 5471,
-    "men_blousonjackets_denimjackets": 585,
-    "men_blousonjackets_stadiumjackets": 222,
-    "men_blousonjackets_ridersjackets": 338,
-    "men_blousonjackets_workjackets": 278
+    "men_blousonjackets_millitaryjackets": 448,
+    "men_blousonjackets_blousonjackets": 1033,
+    "men_blousonjackets_other": 5356,
+    "men_blousonjackets_denimjackets": 578,
+    "men_blousonjackets_stadiumjackets": 216,
+    "men_blousonjackets_ridersjackets": 331,
+    "men_blousonjackets_workjackets": 280
   },
   "page_counts": {
     "men_blousonjackets_millitaryjackets": [
       250,
-      202
+      198
     ],
     "men_blousonjackets_blousonjackets": [
       250,
       250,
       250,
       250,
-      63
+      33
     ],
     "men_blousonjackets_other": [
       250,
@@ -51,26 +51,26 @@
       250,
       250,
       250,
-      221
+      106
     ],
     "men_blousonjackets_denimjackets": [
       250,
       250,
-      85
+      78
     ],
     "men_blousonjackets_stadiumjackets": [
-      222
+      216
     ],
     "men_blousonjackets_ridersjackets": [
       250,
-      88
+      81
     ],
     "men_blousonjackets_workjackets": [
       250,
-      28
+      30
     ]
   },
-  "total_products": 8409,
+  "total_products": 8242,
   "complete": true,
   "parts": [
     {
@@ -6667,139 +6667,7 @@
     },
     {
       "file": "part-1649.json",
-      "count": 5
-    },
-    {
-      "file": "part-1650.json",
-      "count": 5
-    },
-    {
-      "file": "part-1651.json",
-      "count": 5
-    },
-    {
-      "file": "part-1652.json",
-      "count": 5
-    },
-    {
-      "file": "part-1653.json",
-      "count": 5
-    },
-    {
-      "file": "part-1654.json",
-      "count": 5
-    },
-    {
-      "file": "part-1655.json",
-      "count": 5
-    },
-    {
-      "file": "part-1656.json",
-      "count": 5
-    },
-    {
-      "file": "part-1657.json",
-      "count": 5
-    },
-    {
-      "file": "part-1658.json",
-      "count": 5
-    },
-    {
-      "file": "part-1659.json",
-      "count": 5
-    },
-    {
-      "file": "part-1660.json",
-      "count": 5
-    },
-    {
-      "file": "part-1661.json",
-      "count": 5
-    },
-    {
-      "file": "part-1662.json",
-      "count": 5
-    },
-    {
-      "file": "part-1663.json",
-      "count": 5
-    },
-    {
-      "file": "part-1664.json",
-      "count": 5
-    },
-    {
-      "file": "part-1665.json",
-      "count": 5
-    },
-    {
-      "file": "part-1666.json",
-      "count": 5
-    },
-    {
-      "file": "part-1667.json",
-      "count": 5
-    },
-    {
-      "file": "part-1668.json",
-      "count": 5
-    },
-    {
-      "file": "part-1669.json",
-      "count": 5
-    },
-    {
-      "file": "part-1670.json",
-      "count": 5
-    },
-    {
-      "file": "part-1671.json",
-      "count": 5
-    },
-    {
-      "file": "part-1672.json",
-      "count": 5
-    },
-    {
-      "file": "part-1673.json",
-      "count": 5
-    },
-    {
-      "file": "part-1674.json",
-      "count": 5
-    },
-    {
-      "file": "part-1675.json",
-      "count": 5
-    },
-    {
-      "file": "part-1676.json",
-      "count": 5
-    },
-    {
-      "file": "part-1677.json",
-      "count": 5
-    },
-    {
-      "file": "part-1678.json",
-      "count": 5
-    },
-    {
-      "file": "part-1679.json",
-      "count": 5
-    },
-    {
-      "file": "part-1680.json",
-      "count": 5
-    },
-    {
-      "file": "part-1681.json",
-      "count": 5
-    },
-    {
-      "file": "part-1682.json",
-      "count": 4
+      "count": 2
     }
   ]
 }
