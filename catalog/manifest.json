@@ -9,25 +9,25 @@
     "men_blousonjackets_workjackets"
   ],
   "collection_counts": {
-    "men_blousonjackets_millitaryjackets": 448,
-    "men_blousonjackets_blousonjackets": 1033,
-    "men_blousonjackets_other": 5356,
-    "men_blousonjackets_denimjackets": 578,
-    "men_blousonjackets_stadiumjackets": 216,
-    "men_blousonjackets_ridersjackets": 331,
-    "men_blousonjackets_workjackets": 280
+    "men_blousonjackets_millitaryjackets": 436,
+    "men_blousonjackets_blousonjackets": 1018,
+    "men_blousonjackets_other": 5249,
+    "men_blousonjackets_denimjackets": 548,
+    "men_blousonjackets_stadiumjackets": 215,
+    "men_blousonjackets_ridersjackets": 319,
+    "men_blousonjackets_workjackets": 273
   },
   "page_counts": {
     "men_blousonjackets_millitaryjackets": [
       250,
-      198
+      186
     ],
     "men_blousonjackets_blousonjackets": [
       250,
       250,
       250,
       250,
-      33
+      18
     ],
     "men_blousonjackets_other": [
       250,
@@ -50,27 +50,26 @@
       250,
       250,
       250,
-      250,
-      106
+      249
     ],
     "men_blousonjackets_denimjackets": [
       250,
       250,
-      78
+      48
     ],
     "men_blousonjackets_stadiumjackets": [
-      216
+      215
     ],
     "men_blousonjackets_ridersjackets": [
       250,
-      81
+      69
     ],
     "men_blousonjackets_workjackets": [
       250,
-      30
+      23
     ]
   },
-  "total_products": 8242,
+  "total_products": 8058,
   "complete": true,
   "parts": [
     {
@@ -6519,155 +6518,7 @@
     },
     {
       "file": "part-1612.json",
-      "count": 5
-    },
-    {
-      "file": "part-1613.json",
-      "count": 5
-    },
-    {
-      "file": "part-1614.json",
-      "count": 5
-    },
-    {
-      "file": "part-1615.json",
-      "count": 5
-    },
-    {
-      "file": "part-1616.json",
-      "count": 5
-    },
-    {
-      "file": "part-1617.json",
-      "count": 5
-    },
-    {
-      "file": "part-1618.json",
-      "count": 5
-    },
-    {
-      "file": "part-1619.json",
-      "count": 5
-    },
-    {
-      "file": "part-1620.json",
-      "count": 5
-    },
-    {
-      "file": "part-1621.json",
-      "count": 5
-    },
-    {
-      "file": "part-1622.json",
-      "count": 5
-    },
-    {
-      "file": "part-1623.json",
-      "count": 5
-    },
-    {
-      "file": "part-1624.json",
-      "count": 5
-    },
-    {
-      "file": "part-1625.json",
-      "count": 5
-    },
-    {
-      "file": "part-1626.json",
-      "count": 5
-    },
-    {
-      "file": "part-1627.json",
-      "count": 5
-    },
-    {
-      "file": "part-1628.json",
-      "count": 5
-    },
-    {
-      "file": "part-1629.json",
-      "count": 5
-    },
-    {
-      "file": "part-1630.json",
-      "count": 5
-    },
-    {
-      "file": "part-1631.json",
-      "count": 5
-    },
-    {
-      "file": "part-1632.json",
-      "count": 5
-    },
-    {
-      "file": "part-1633.json",
-      "count": 5
-    },
-    {
-      "file": "part-1634.json",
-      "count": 5
-    },
-    {
-      "file": "part-1635.json",
-      "count": 5
-    },
-    {
-      "file": "part-1636.json",
-      "count": 5
-    },
-    {
-      "file": "part-1637.json",
-      "count": 5
-    },
-    {
-      "file": "part-1638.json",
-      "count": 5
-    },
-    {
-      "file": "part-1639.json",
-      "count": 5
-    },
-    {
-      "file": "part-1640.json",
-      "count": 5
-    },
-    {
-      "file": "part-1641.json",
-      "count": 5
-    },
-    {
-      "file": "part-1642.json",
-      "count": 5
-    },
-    {
-      "file": "part-1643.json",
-      "count": 5
-    },
-    {
-      "file": "part-1644.json",
-      "count": 5
-    },
-    {
-      "file": "part-1645.json",
-      "count": 5
-    },
-    {
-      "file": "part-1646.json",
-      "count": 5
-    },
-    {
-      "file": "part-1647.json",
-      "count": 5
-    },
-    {
-      "file": "part-1648.json",
-      "count": 5
-    },
-    {
-      "file": "part-1649.json",
-      "count": 2
+      "count": 3
     }
   ]
 }
