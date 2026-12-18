@@ -1,5 +1,5 @@
 {
-  "total_scanned": 8045,
+  "total_scanned": 8034,
   "matches": [
     {
       "id": "9858232713475",
@@ -1691,6 +1691,38 @@
         "size_M"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0643/3128/4739/files/b119326a0001_1.jpg?v=1775732611",
+      "notable": true,
+      "score": 78
+    },
+    {
+      "id": "9892523344131",
+      "brand": "Graphpaper",
+      "title": "Graphpaper Denim jackets",
+      "handle": "0594426d0023",
+      "url": "https://ragtag-global.com/products/0594426d0023",
+      "color": "Black",
+      "size": "1 (S size)",
+      "width_cm": 65.0,
+      "length_cm": 59.0,
+      "sleeve_cm": 59.0,
+      "ratio": 1.102,
+      "material": "100% cotton, (leather part) cowhide",
+      "other_details": "Season: All season Pockets: Yes Outside Pockets: 4 Translucency: None Fabric thickness: normal Lining: None Elasticity: None Gloss: None Opening and closing: button Pattern: Plain Store information Product condition N Like new or almost new, may have some impr",
+      "padding": "not specified",
+      "season": "unknown",
+      "price_raw": "49160",
+      "currency": "unverified",
+      "tags": [
+        "category_cj",
+        "color_Black",
+        "condition_A",
+        "countryoforigin_Japan",
+        "gender_Mens",
+        "product-type_Blouson jackets",
+        "season_all-season",
+        "size_S"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0643/3128/4739/files/0594426d0023_1.jpg?v=1797120392",
       "notable": true,
       "score": 78
     },
@@ -4537,6 +4569,38 @@
       "score": 70
     },
     {
+      "id": "9913961021699",
+      "brand": "AMBUSH",
+      "title": "AMBUSH Motercycle Jackets",
+      "handle": "3357226d0012",
+      "url": "https://ragtag-global.com/products/3357226d0012",
+      "color": "Gray",
+      "size": "2 (Medium)",
+      "width_cm": 60.0,
+      "length_cm": 63.5,
+      "sleeve_cm": 63.5,
+      "ratio": 0.945,
+      "material": "Cowhide, (Lining) 100% cotton",
+      "other_details": "Season: Autumn-Winter Pockets: Yes, 4 outside pockets, 1 inside pocket Translucency: None Fabric thickness: normal Lining: Yes Elasticity: None Gloss: None Opening and closing: zipper Store information Product condition N Like new or almost new, may have some ",
+      "padding": "not specified",
+      "season": "autumn/winter",
+      "price_raw": "52740",
+      "currency": "unverified",
+      "tags": [
+        "category_cj",
+        "color_Gray",
+        "condition_B",
+        "countryoforigin_Japan",
+        "gender_Mens",
+        "product-type_Blouson jackets",
+        "season_autumn/winter",
+        "size_M"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0643/3128/4739/files/3357226d0012_1.jpg?v=1797572455",
+      "notable": true,
+      "score": 69
+    },
+    {
       "id": "9896213446915",
       "brand": "BEAMS",
       "title": "BEAMS Motercycle Jackets",
@@ -5685,70 +5749,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0643/3128/4739/files/0199925n0683_1.jpg?v=1775615987",
       "notable": true,
       "score": 67
-    },
-    {
-      "id": "9904292954371",
-      "brand": "YAECA",
-      "title": "YAECA Work jackets",
-      "handle": "0185926d0006",
-      "url": "https://ragtag-global.com/products/0185926d0006",
-      "color": "Black",
-      "size": "M",
-      "width_cm": 53.0,
-      "length_cm": 56.0,
-      "sleeve_cm": 56.0,
-      "ratio": 0.946,
-      "material": "55% cotton, 45% nylon",
-      "other_details": "Season: Spring-Summer Pockets: Yes Outside Pockets: 2 Translucency: None Fabric thickness: normal Lining: None Elasticity: None Gloss: None Opening and closing: snap button Pattern: patterned Store information Product condition N Like new or almost new, may ha",
-      "padding": "not specified",
-      "season": "spring/summer",
-      "price_raw": "16284",
-      "currency": "unverified",
-      "tags": [
-        "category_cj",
-        "color_Black",
-        "condition_B",
-        "countryoforigin_Japan",
-        "gender_Mens",
-        "product-type_Blouson jackets",
-        "season_spring/summer",
-        "size_M"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0643/3128/4739/files/0185926d0006_1.jpg?v=1797373713",
-      "notable": true,
-      "score": 67
-    },
-    {
-      "id": "9892633280771",
-      "brand": "A.PRESSE",
-      "title": "A.PRESSE Work jackets",
-      "handle": "a533226d0013",
-      "url": "https://ragtag-global.com/products/a533226d0013",
-      "color": "Black",
-      "size": "3 (Large)",
-      "width_cm": 58.0,
-      "length_cm": 61.0,
-      "sleeve_cm": 61.0,
-      "ratio": 0.951,
-      "material": "100% linen",
-      "other_details": "Season: Spring-Summer Pockets: 3 outside pockets, 1 inside pocket Translucency: None Fabric thickness: normal Lining: None Elasticity: None Gloss: None Opening and closing: button Store information Product condition N Like new or almost new, may have some impr",
-      "padding": "not specified",
-      "season": "spring/summer",
-      "price_raw": "62614",
-      "currency": "unverified",
-      "tags": [
-        "category_cj",
-        "color_Black",
-        "condition_B",
-        "countryoforigin_Japan",
-        "gender_Mens",
-        "product-type_Blouson jackets",
-        "season_spring/summer",
-        "size_L"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0643/3128/4739/files/a533226d0013_1.jpg?v=1797123544",
-      "notable": true,
-      "score": 66
     }
   ]
 }

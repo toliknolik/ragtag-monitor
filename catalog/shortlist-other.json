@@ -1117,6 +1117,38 @@
       "score": 61
     },
     {
+      "id": "9913943261443",
+      "brand": "WTAPS",
+      "title": "WTAPS Other",
+      "handle": "3304126d0015",
+      "url": "https://ragtag-global.com/products/3304126d0015",
+      "color": "Black",
+      "size": "03 (Large)",
+      "width_cm": 63.5,
+      "length_cm": 62.5,
+      "sleeve_cm": 62.5,
+      "ratio": 1.016,
+      "material": "65% polyester, 35% cotton",
+      "other_details": "Season: Spring-Summer Pockets: Yes Outside Pockets: 4 Translucency: None Fabric thickness: normal Lining: None Elasticity: None Gloss: None Opening and closing: button Pattern: Plain Store information Product condition N Like new or almost new, may have some i",
+      "padding": "not specified",
+      "season": "spring/summer",
+      "price_raw": "63915",
+      "currency": "unverified",
+      "tags": [
+        "category_cj",
+        "color_Black",
+        "condition_B",
+        "countryoforigin_Japan",
+        "gender_Mens",
+        "product-type_Blouson jackets",
+        "season_spring/summer",
+        "size_L"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0643/3128/4739/files/3304126d0015_1.jpg?v=1797571937",
+      "notable": false,
+      "score": 61
+    },
+    {
       "id": "9379539222787",
       "brand": "We11done",
       "title": "We11done Other",
@@ -2039,38 +2071,6 @@
         "size_M"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0643/3128/4739/files/0701326d0002_1.jpg?v=1796690240",
-      "notable": false,
-      "score": 53
-    },
-    {
-      "id": "9582912012547",
-      "brand": "Doublet",
-      "title": "Doublet Other",
-      "handle": "0701326g0005",
-      "url": "https://ragtag-global.com/products/0701326g0005",
-      "color": "Black",
-      "size": "M",
-      "width_cm": 63.0,
-      "length_cm": 52.0,
-      "sleeve_cm": 52.0,
-      "ratio": 1.212,
-      "material": "55% acrylic, 45% polyester, (pile) 100% acrylic, (lining) 100% cupra",
-      "other_details": "Season: Autumn-Winter Pockets: 2 outside pockets, 1 inside pocket Translucency: None Fabric thickness: normal Lining: Yes Elasticity: None Gloss: None Opening and closing: None Pattern: Plain Store information Product condition N Like new or almost new, may ha",
-      "padding": "not specified",
-      "season": "autumn/winter",
-      "price_raw": "56537",
-      "currency": "unverified",
-      "tags": [
-        "category_cj",
-        "color_Black",
-        "condition_B",
-        "countryoforigin_Japan",
-        "gender_Mens",
-        "product-type_Blouson jackets",
-        "season_autumn/winter",
-        "size_M"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0643/3128/4739/files/0701326g0005_1.jpg?v=1786227374",
       "notable": false,
       "score": 53
     }
