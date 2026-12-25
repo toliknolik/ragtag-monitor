@@ -1,7 +1,7 @@
 {
-  "total_scanned": 8049,
-  "matching_filters": 773,
-  "notable_matches": 349,
+  "total_scanned": 7996,
+  "matching_filters": 769,
+  "notable_matches": 345,
   "top": [
     {
       "id": "9858232713475",
@@ -994,6 +994,38 @@
       "score": 81
     },
     {
+      "id": "9244937715971",
+      "brand": "THIRD PARTY",
+      "title": "THIRD PARTY Millitary jackets",
+      "handle": "0199925n0685",
+      "url": "https://ragtag-global.com/products/0199925n0685",
+      "color": "Black",
+      "size": "M",
+      "width_cm": 58.0,
+      "length_cm": 57.0,
+      "sleeve_cm": 57.0,
+      "ratio": 1.018,
+      "material": "98% cotton, 2% polyurethane, (lining) 100% cotton",
+      "other_details": "Season: Spring-Summer Pockets: Yes Outside Pockets: 4 Translucency: None Fabric thickness: normal Lining: Yes Elasticity: None Gloss: None Opening and closing: snap button Opening and closing: zipper Store information Product condition N Like new or almost new",
+      "padding": "not specified",
+      "season": "spring/summer",
+      "price_raw": "40588",
+      "currency": "unverified",
+      "tags": [
+        "category_cj",
+        "color_Black",
+        "condition_NEW",
+        "countryoforigin_Japan",
+        "gender_Mens",
+        "product-type_Blouson jackets",
+        "season_spring/summer",
+        "size_M"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0643/3128/4739/files/0199925n0685_1.jpg?v=1773474625",
+      "notable": true,
+      "score": 81
+    },
+    {
       "id": "9214508761347",
       "brand": "UNION LAUNCH",
       "title": "UNION LAUNCH Work jackets",
@@ -1248,38 +1280,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0643/3128/4739/files/2006726n0016_1.jpg?v=1794435069",
       "notable": true,
       "score": 79
-    },
-    {
-      "id": "9757177282819",
-      "brand": "AMBUSH",
-      "title": "AMBUSH Denim jackets",
-      "handle": "3357226o3288",
-      "url": "https://ragtag-global.com/products/3357226o3288",
-      "color": "Gray (denim)",
-      "size": "M",
-      "width_cm": 65.0,
-      "length_cm": 61.0,
-      "sleeve_cm": 61.0,
-      "ratio": 1.066,
-      "material": "100% cotton",
-      "other_details": "Season: All season Pockets: Yes Outside Pockets: 4 Translucency: None Fabric thickness: normal Lining: None Elasticity: None Gloss: None Opening and closing: button Opening and closing: zipper Store information Product condition N Like new or almost new, may h",
-      "padding": "not specified",
-      "season": "unknown",
-      "price_raw": "30389",
-      "currency": "unverified",
-      "tags": [
-        "category_cj",
-        "color_Gray",
-        "condition_NEW",
-        "countryoforigin_Japan",
-        "gender_Mens",
-        "product-type_Blouson jackets",
-        "season_all-season",
-        "size_M"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0643/3128/4739/files/3357226o3288_1.jpg?v=1793055631",
-      "notable": true,
-      "score": 78
     }
   ]
 }

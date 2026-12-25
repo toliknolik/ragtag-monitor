@@ -1181,6 +1181,38 @@
       "score": 61
     },
     {
+      "id": "9835045093635",
+      "brand": "WTAPS",
+      "title": "WTAPS Other",
+      "handle": "3304126n0093",
+      "url": "https://ragtag-global.com/products/3304126n0093",
+      "color": "Black (denim)",
+      "size": "2 (Medium)",
+      "width_cm": 62.0,
+      "length_cm": 57.0,
+      "sleeve_cm": 57.0,
+      "ratio": 1.088,
+      "material": "100% cotton",
+      "other_details": "Season: Spring-Summer Pockets: Yes Outside Pockets: 4 Translucency: None Fabric thickness: normal Lining: None Elasticity: None Gloss: None Opening and closing: button Pattern: printed logo Store information Product condition N Like new or almost new, may have",
+      "padding": "not specified",
+      "season": "spring/summer",
+      "price_raw": "33210",
+      "currency": "unverified",
+      "tags": [
+        "category_cj",
+        "color_Black",
+        "condition_A",
+        "countryoforigin_Japan",
+        "gender_Mens",
+        "product-type_Blouson jackets",
+        "season_spring/summer",
+        "size_M"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0643/3128/4739/files/3304126n0093_1.jpg?v=1795734626",
+      "notable": false,
+      "score": 61
+    },
+    {
       "id": "9379539222787",
       "brand": "We11done",
       "title": "We11done Other",
@@ -2039,38 +2071,6 @@
         "size_S"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0643/3128/4739/files/9557426d0001_1.jpg?v=1797204342",
-      "notable": false,
-      "score": 53
-    },
-    {
-      "id": "9906873532675",
-      "brand": "Cactus Jack",
-      "title": "Cactus Jack Other",
-      "handle": "a536426d0002",
-      "url": "https://ragtag-global.com/products/a536426d0002",
-      "color": "Black",
-      "size": "L",
-      "width_cm": 62.0,
-      "length_cm": 62.0,
-      "sleeve_cm": 62.0,
-      "ratio": 1.0,
-      "material": "100% polyester",
-      "other_details": "Season: Autumn-Winter Pockets: Yes Outside Pockets: 2 Translucency: None Fabric thickness: normal Lining: None Elasticity: None Gloss: None Opening and closing: zipper Pattern: Plain Store information Product condition N Like new or almost new, may have some i",
-      "padding": "not specified",
-      "season": "autumn/winter",
-      "price_raw": "50353",
-      "currency": "unverified",
-      "tags": [
-        "category_st",
-        "color_Black",
-        "condition_B",
-        "countryoforigin_China",
-        "gender_Mens",
-        "product-type_Blouson jackets",
-        "season_autumn/winter",
-        "size_L"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0643/3128/4739/files/a536426d0002_1.jpg?v=1797419158",
       "notable": false,
       "score": 53
     }
