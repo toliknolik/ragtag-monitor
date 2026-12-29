@@ -1,7 +1,7 @@
 {
-  "total_scanned": 7998,
-  "matching_filters": 766,
-  "notable_matches": 345,
+  "total_scanned": 7990,
+  "matching_filters": 777,
+  "notable_matches": 348,
   "top": [
     {
       "id": "9858232713475",
@@ -575,6 +575,38 @@
         "size_L"
       ],
       "image_url": "https://cdn.shopify.com/s/files/1/0643/3128/4739/files/0526525s0023_1.jpg?v=1759188767",
+      "notable": true,
+      "score": 86
+    },
+    {
+      "id": "9946453606659",
+      "brand": "Supreme",
+      "title": "Supreme Millitary jackets",
+      "handle": "3303326d0355",
+      "url": "https://ragtag-global.com/products/3303326d0355",
+      "color": "Black",
+      "size": "S",
+      "width_cm": 60.0,
+      "length_cm": 58.5,
+      "sleeve_cm": 58.5,
+      "ratio": 1.026,
+      "material": "100% cotton",
+      "other_details": "Season: Spring-Summer Pockets: Yes Outside Pockets: 4 Translucency: None Fabric thickness: normal Lining: None Elasticity: None Gloss: None Opening and closing: button Pattern: Plain Store information Product condition N Like new or almost new, may have some i",
+      "padding": "not specified",
+      "season": "spring/summer",
+      "price_raw": "66302",
+      "currency": "unverified",
+      "tags": [
+        "category_st",
+        "color_Black",
+        "condition_B",
+        "countryoforigin_China",
+        "gender_Mens",
+        "product-type_Blouson jackets",
+        "season_spring/summer",
+        "size_S"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0643/3128/4739/files/3303326d0355_1.jpg?v=1798495153",
       "notable": true,
       "score": 86
     },
@@ -1248,38 +1280,6 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0643/3128/4739/files/2001426s0013_1.jpg?v=1788816967",
       "notable": true,
       "score": 80
-    },
-    {
-      "id": "9798177915139",
-      "brand": "Y-3",
-      "title": "Y-3 Other",
-      "handle": "2006726n0016",
-      "url": "https://ragtag-global.com/products/2006726n0016",
-      "color": "Black",
-      "size": "L",
-      "width_cm": 76.0,
-      "length_cm": 66.0,
-      "sleeve_cm": 66.0,
-      "ratio": 1.152,
-      "material": "69% rayon, 26% nylon, 5% linen",
-      "other_details": "Season: Spring-Summer Pockets: Yes Outside Pockets: 4 Translucency: None Fabric thickness: normal Lining: None Elasticity: None Gloss: None Opening and shutting: Double zip Pattern: Plain Store information Product condition N Like new or almost new, may have s",
-      "padding": "not specified",
-      "season": "spring/summer",
-      "price_raw": "34838",
-      "currency": "unverified",
-      "tags": [
-        "category_md",
-        "color_Black",
-        "condition_B",
-        "countryoforigin_Vietnam",
-        "gender_Mens",
-        "product-type_Blouson jackets",
-        "season_spring/summer",
-        "size_L"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0643/3128/4739/files/2006726n0016_1.jpg?v=1794435069",
-      "notable": true,
-      "score": 79
     }
   ]
 }

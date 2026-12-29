@@ -9,18 +9,18 @@
     "men_blousonjackets_workjackets"
   ],
   "collection_counts": {
-    "men_blousonjackets_millitaryjackets": 444,
+    "men_blousonjackets_millitaryjackets": 443,
     "men_blousonjackets_blousonjackets": 997,
-    "men_blousonjackets_other": 5210,
-    "men_blousonjackets_denimjackets": 561,
+    "men_blousonjackets_other": 5202,
+    "men_blousonjackets_denimjackets": 562,
     "men_blousonjackets_stadiumjackets": 184,
-    "men_blousonjackets_ridersjackets": 308,
-    "men_blousonjackets_workjackets": 294
+    "men_blousonjackets_ridersjackets": 306,
+    "men_blousonjackets_workjackets": 296
   },
   "page_counts": {
     "men_blousonjackets_millitaryjackets": [
       250,
-      194
+      193
     ],
     "men_blousonjackets_blousonjackets": [
       250,
@@ -49,26 +49,26 @@
       250,
       250,
       250,
-      210
+      202
     ],
     "men_blousonjackets_denimjackets": [
       250,
       250,
-      61
+      62
     ],
     "men_blousonjackets_stadiumjackets": [
       184
     ],
     "men_blousonjackets_ridersjackets": [
       250,
-      58
+      56
     ],
     "men_blousonjackets_workjackets": [
       250,
-      44
+      46
     ]
   },
-  "total_products": 7998,
+  "total_products": 7990,
   "complete": true,
   "parts": [
     {
@@ -6462,14 +6462,6 @@
     {
       "file": "part-1598.json",
       "count": 5
-    },
-    {
-      "file": "part-1599.json",
-      "count": 5
-    },
-    {
-      "file": "part-1600.json",
-      "count": 3
     }
   ]
 }
