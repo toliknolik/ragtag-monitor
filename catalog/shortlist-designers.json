@@ -1,5 +1,5 @@
 {
-  "total_scanned": 7990,
+  "total_scanned": 7993,
   "matches": [
     {
       "id": "9858232713475",
@@ -4859,33 +4859,34 @@
       "score": 69
     },
     {
-      "id": "9350220415235",
+      "id": "9746918048003",
       "brand": "PRADA",
       "title": "PRADA Other",
-      "handle": "4103726m0156",
-      "url": "https://ragtag-global.com/products/4103726m0156",
+      "handle": "4103726o0116",
+      "url": "https://ragtag-global.com/products/4103726o0116",
       "color": "Black",
       "size": "M",
       "width_cm": 60.0,
-      "length_cm": 61.0,
-      "sleeve_cm": 61.0,
-      "ratio": 0.984,
-      "material": "(Outer and lining) 100% nylon, (Filling) 100% polyester, (Leather part) Cowhide",
-      "other_details": "Season: Autumn-Winter Pockets: Yes Outer pocket: 1, inner pocket: 1 Translucency: None Fabric thickness: normal Lining: Yes Elasticity: None Gloss: Yes Opening and closing: button Pattern: Plain Store information Product condition N Like new or almost new, may",
+      "length_cm": 63.0,
+      "sleeve_cm": 63.0,
+      "ratio": 0.952,
+      "material": "(Outer and lining) 100% nylon, (Filling) 100% polyester",
+      "other_details": "Season: Autumn-Winter Pockets: Yes, 2 outside pockets, 2 inside pockets Translucency: None Fabric thickness: normal Lining: Yes Elasticity: None Gloss: Yes Opening and closing: zipper Pattern: Plain Store information Product condition N Like new or almost new,",
       "padding": "not specified",
       "season": "autumn/winter",
-      "price_raw": "201928",
+      "price_raw": "260518",
       "currency": "unverified",
       "tags": [
         "category_cb",
         "color_Black",
-        "condition_B",
+        "condition_A",
+        "countryoforigin_Romania",
         "gender_Mens",
         "product-type_Blouson jackets",
         "season_autumn/winter",
         "size_M"
       ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0643/3128/4739/files/4103726m0156_1.jpg?v=1774911080",
+      "image_url": "https://cdn.shopify.com/s/files/1/0643/3128/4739/files/4103726o0116_1.jpg?v=1792712428",
       "notable": true,
       "score": 69
     },
