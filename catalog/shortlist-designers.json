@@ -1,5 +1,5 @@
 {
-  "total_scanned": 7960,
+  "total_scanned": 7896,
   "matches": [
     {
       "id": "9858232713475",
@@ -2527,38 +2527,6 @@
       "score": 78
     },
     {
-      "id": "9351133102339",
-      "brand": "N.HOOLYWOOD",
-      "title": "N.HOOLYWOOD Other",
-      "handle": "0304326m0162",
-      "url": "https://ragtag-global.com/products/0304326m0162",
-      "color": "Gray",
-      "size": "36 (S rank)",
-      "width_cm": 61.0,
-      "length_cm": 57.0,
-      "sleeve_cm": 57.0,
-      "ratio": 1.07,
-      "material": "85% cotton, 15% polyester",
-      "other_details": "Season: Autumn-Winter Pockets: Yes Outside Pockets: 4 Translucency: None Fabric thickness: normal Lining: None Elasticity: None Gloss: None Opening and closing: snap button Pattern: Plain Store information Product condition N Like new or almost new, may have s",
-      "padding": "not specified",
-      "season": "autumn/winter",
-      "price_raw": "38418",
-      "currency": "unverified",
-      "tags": [
-        "category_cj",
-        "color_Gray",
-        "condition_B",
-        "countryoforigin_Vietnam",
-        "gender_Mens",
-        "product-type_Blouson jackets",
-        "season_autumn/winter",
-        "size_S"
-      ],
-      "image_url": "https://cdn.shopify.com/s/files/1/0643/3128/4739/files/0304326m0162_1.jpg?v=1774993044",
-      "notable": true,
-      "score": 78
-    },
-    {
       "id": "9390544912643",
       "brand": "OAMC",
       "title": "OAMC Other",
@@ -4409,6 +4377,38 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0643/3128/4739/files/2006726o0045_1.jpg?v=1792187621",
       "notable": true,
       "score": 70
+    },
+    {
+      "id": "9896213446915",
+      "brand": "BEAMS",
+      "title": "BEAMS Motercycle Jackets",
+      "handle": "0101626d0020",
+      "url": "https://ragtag-global.com/products/0101626d0020",
+      "color": "Black",
+      "size": "L",
+      "width_cm": 60.0,
+      "length_cm": 61.5,
+      "sleeve_cm": 61.5,
+      "ratio": 0.976,
+      "material": "Sheepskin, (Lining) 100% Polyester, (Other fabric) 100% Cotton",
+      "other_details": "Season: Autumn-Winter Pockets: Yes, 2 outside pockets, 2 inside pockets Translucency: None Fabric thickness: normal Lining: Yes Elasticity: None Gloss: None Opening and closing: button Pattern: Plain Store information Product condition N Like new or almost new",
+      "padding": "not specified",
+      "season": "autumn/winter",
+      "price_raw": "37550",
+      "currency": "unverified",
+      "tags": [
+        "category_cj",
+        "color_Black",
+        "condition_B",
+        "countryoforigin_China",
+        "gender_Mens",
+        "product-type_Blouson jackets",
+        "season_autumn/winter",
+        "size_L"
+      ],
+      "image_url": "https://cdn.shopify.com/s/files/1/0643/3128/4739/files/0101626d0020_1.jpg?v=1797207700",
+      "notable": true,
+      "score": 69
     },
     {
       "id": "9446587367683",

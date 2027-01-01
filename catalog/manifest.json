@@ -9,24 +9,24 @@
     "men_blousonjackets_workjackets"
   ],
   "collection_counts": {
-    "men_blousonjackets_millitaryjackets": 438,
-    "men_blousonjackets_blousonjackets": 995,
-    "men_blousonjackets_other": 5173,
-    "men_blousonjackets_denimjackets": 566,
-    "men_blousonjackets_stadiumjackets": 181,
-    "men_blousonjackets_ridersjackets": 314,
-    "men_blousonjackets_workjackets": 293
+    "men_blousonjackets_millitaryjackets": 435,
+    "men_blousonjackets_blousonjackets": 988,
+    "men_blousonjackets_other": 5134,
+    "men_blousonjackets_denimjackets": 560,
+    "men_blousonjackets_stadiumjackets": 176,
+    "men_blousonjackets_ridersjackets": 313,
+    "men_blousonjackets_workjackets": 290
   },
   "page_counts": {
     "men_blousonjackets_millitaryjackets": [
       250,
-      188
+      185
     ],
     "men_blousonjackets_blousonjackets": [
       250,
       250,
       250,
-      245
+      238
     ],
     "men_blousonjackets_other": [
       250,
@@ -49,26 +49,26 @@
       250,
       250,
       250,
-      173
+      134
     ],
     "men_blousonjackets_denimjackets": [
       250,
       250,
-      66
+      60
     ],
     "men_blousonjackets_stadiumjackets": [
-      181
+      176
     ],
     "men_blousonjackets_ridersjackets": [
       250,
-      64
+      63
     ],
     "men_blousonjackets_workjackets": [
       250,
-      43
+      40
     ]
   },
-  "total_products": 7960,
+  "total_products": 7896,
   "complete": true,
   "parts": [
     {
@@ -6389,55 +6389,7 @@
     },
     {
       "file": "part-1580.json",
-      "count": 5
-    },
-    {
-      "file": "part-1581.json",
-      "count": 5
-    },
-    {
-      "file": "part-1582.json",
-      "count": 5
-    },
-    {
-      "file": "part-1583.json",
-      "count": 5
-    },
-    {
-      "file": "part-1584.json",
-      "count": 5
-    },
-    {
-      "file": "part-1585.json",
-      "count": 5
-    },
-    {
-      "file": "part-1586.json",
-      "count": 5
-    },
-    {
-      "file": "part-1587.json",
-      "count": 5
-    },
-    {
-      "file": "part-1588.json",
-      "count": 5
-    },
-    {
-      "file": "part-1589.json",
-      "count": 5
-    },
-    {
-      "file": "part-1590.json",
-      "count": 5
-    },
-    {
-      "file": "part-1591.json",
-      "count": 5
-    },
-    {
-      "file": "part-1592.json",
-      "count": 5
+      "count": 1
     }
   ]
 }
